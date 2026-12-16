@@ -1,0 +1,16 @@
+C:\Users\USER\source\repos\FactoryDP\FactoryDP\bin\Debug\net9.0\FactoryDP.exe
+C:\Users\USER\source\repos\FactoryDP\FactoryDP\bin\Debug\net9.0\FactoryDP.deps.json
+C:\Users\USER\source\repos\FactoryDP\FactoryDP\bin\Debug\net9.0\FactoryDP.runtimeconfig.json
+C:\Users\USER\source\repos\FactoryDP\FactoryDP\bin\Debug\net9.0\FactoryDP.runtimeconfig.dev.json
+C:\Users\USER\source\repos\FactoryDP\FactoryDP\bin\Debug\net9.0\FactoryDP.dll
+C:\Users\USER\source\repos\FactoryDP\FactoryDP\bin\Debug\net9.0\FactoryDP.pdb
+C:\Users\USER\source\repos\FactoryDP\FactoryDP\obj\Debug\net9.0\FactoryDP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\FactoryDP\FactoryDP\obj\Debug\net9.0\FactoryDP.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\FactoryDP\FactoryDP\obj\Debug\net9.0\FactoryDP.AssemblyInfo.cs
+C:\Users\USER\source\repos\FactoryDP\FactoryDP\obj\Debug\net9.0\FactoryDP.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\FactoryDP\FactoryDP\obj\Debug\net9.0\FactoryDP.dll
+C:\Users\USER\source\repos\FactoryDP\FactoryDP\obj\Debug\net9.0\refint\FactoryDP.dll
+C:\Users\USER\source\repos\FactoryDP\FactoryDP\obj\Debug\net9.0\FactoryDP.pdb
+C:\Users\USER\source\repos\FactoryDP\FactoryDP\obj\Debug\net9.0\FactoryDP.genruntimeconfig.cache
+C:\Users\USER\source\repos\FactoryDP\FactoryDP\obj\Debug\net9.0\ref\FactoryDP.dll
+C:\Users\USER\source\repos\FactoryDP\FactoryDP\obj\Debug\net9.0\FactoryDP.csproj.Up2Date
